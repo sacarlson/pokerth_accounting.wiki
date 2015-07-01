@@ -34,8 +34,8 @@ This present release of pokerth_accounting is a bare bones proof of concept.  In
 
 # Example Screen shots
 These are some screen shots of a recent session captured in sqlitebrowser
-[shot1](https://drive.google.com/file/d/0B4pSHwxHXW9ScHNtU1BSR01jdm8/view?usp=sharing)
-[shot2](https://drive.google.com/file/d/0B4pSHwxHXW9SUENqOF9jTm1QcmM/view?usp=sharing)
+[Screen_shot1](https://drive.google.com/file/d/0B4pSHwxHXW9ScHNtU1BSR01jdm8/view?usp=sharing)
+[Screen_shot2](https://drive.google.com/file/d/0B4pSHwxHXW9SUENqOF9jTm1QcmM/view?usp=sharing)
 Explaining what is seen in the Players Table of the sqlite database when this shot was taken (not fully labled correctly at the time)
 Name : is the nicknames used by the players in the game
 Ballance : is the local accounting of what was sent to Stellar accounts
