@@ -34,3 +34,8 @@ This present release of pokerth_accounting is a bare bones proof of concept.  In
 
 # Conclusion
 At present this is just a prof of concept that can now be tested with the primitive code that I have now created at this point to see if people will start to accept this new method of real or fake money poker playing and accounting method over the present ranking and score keeping system now used on pokerth.  It all looks fun and exciting to me and I hope it is for some of you as well.
+
+# Example Screen shots
+These are some screen shots of a recent session captured in sqlitebrowser
+[shot1](https://drive.google.com/file/d/0B4pSHwxHXW9ScHNtU1BSR01jdm8/view?usp=sharing)
+[shot2](https://drive.google.com/file/d/0B4pSHwxHXW9SUENqOF9jTm1QcmM/view?usp=sharing)
