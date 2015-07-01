@@ -39,3 +39,12 @@ At present this is just a prof of concept that can now be tested with the primit
 These are some screen shots of a recent session captured in sqlitebrowser
 [shot1](https://drive.google.com/file/d/0B4pSHwxHXW9ScHNtU1BSR01jdm8/view?usp=sharing)
 [shot2](https://drive.google.com/file/d/0B4pSHwxHXW9SUENqOF9jTm1QcmM/view?usp=sharing)
+Explaining what is seen in the Players Table of the sqlite database when this shot was taken (not fully labled correctly at the time)
+Name : is the nicknames used by the players in the game
+Ballance : is the local accounting of what was sent to Stellar accounts
+AccountID: is the Stellar account number used to send funds
+master_secret : is the secreet number used to access the auto created accounts
+AccBal : this is the STR ballance or native currency now seen in the Stellar network. 
+AccDiff: was intened for something else but at this time was used to store the account ballance of "CHP" currency now in the users account
+
+We will see a difference in the numbers of Ballance and AccDiff if there was a problem in any of the transactions sent the players during the game.  As you see in this game that had about 100 transactions the two numbers are the same meaning it was a perfect transmision of all transactions in this game.  The table is partly filled in after the game with an added utility that updates all the account ballances as seen on the test.stellar.org network.
