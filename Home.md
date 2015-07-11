@@ -1,6 +1,6 @@
 # Pokerth_accounting
 By Sacarlson
-updated Jul 1 2015
+updated Jul 11 2015
 
 # What is Pokerth_accounting?
 pokerth_accounting.rb is a small add on ruby program that runs on the side of the popular Pokerth open source Texas holdem poker game.  It's original intent is to test the interface of real money gaming to pokerth using crypto currency such as Bitcoin Stellar or Ripple crypto money but it can also be used as a simple accounting method or score keeping method for pokerth that can supplement the present ranking system that is presently used to judge you opponents skills.  At the time of this writing, pokerth_accounting runs in the background as you play a normal game on Pokerth.  pokerth_accounting detects when you loose a hand in pokerth and determins from this information who you owe money to and sends the winner or winners of the hand what you owe them using the Stellar.org payment system.  At this time for test we are using worthless created crypto currency I now have named "CHP" for chips.  As this is just for test at this time the pokerth_accounting software creates new activated test.stellar.org accounts for each member in the poker game you are playing with at the time so that it has someone to send the money to before we have real players using the system. 
@@ -9,6 +9,41 @@ What the pokerth_accounting.rb local database does not contain at this time, but
 
 # How to install and use
  There is a pdf file in the package that can also be seen here at: [https://github.com/sacarlson/pokerth_accounting/blob/master/instruction_manual.pdf](https://github.com/sacarlson/pokerth_accounting/blob/master/instruction_manual.pdf)  That provides details of how to install, how to use and a breaf outline of the present features included at this time. It also contains embeded screen shots and explains what is seen on the screens in the doc.
+
+# Present working features as of July 11, 2015
+
+*  Local accounting of each player you play with to see how much money or chips over time you have lost to each game player on pokerth.
+
+*  Real time Stellar.org network currency transactions done at the end of each hand (can be disabled to only do local accounting above)
+
+*  Changeable currency to any Stellar.org supported or created currency, default is worthless CHP chips but also Bitcoin BTC or USD, EUR, YEN, GLD.... any crypto currency also can be transacted
+
+*  Settable issurer of currency gateway on Stellar or Ripple networks
+
+*  Auto creation of Stellar.org testnet account number and secrete number at first run that is auto credited with crypto starting cash chips of 100,000 CHP to start for FREE from http://poker.surething.biz. 
+
+* Global score keeping of how many CHP you made or lost and to whom, that the whole world can see, for all registered poker.surething.biz players.  At present it's just a simple table with the Stellar CHP and STR balances of every registered player.  We will make it pretty with searches for players and stuff later. 
+
+*  Settable Stellar or Ripple or other currency networks you create can be selected
+
+*  Chip multiple selectable (Chip_Mult) to allow 10,000 chips to be just 1 cent or .0001 BTC or any multiple.
+
+*  Audio voice status can be enabled to hear status of Stellar transactions going in and out in real time.
+
+*  Audits transactions received on Stellar with what was seen locally in game play
+
+*  by default we use the completely free Stellar.org testnet with worthless but trackable CHP
+
+*  All transactions on Stellar.org are public and trackable so you can research who won how many chips from who at what time.   This is also good to research possible players that you think might be colluding
+
+* In Real money mode you can play for real money in any country in the world in any currency without having your assess taken away. 
+
+
+* Disable Future Stellar payments to selected players in present and future games.
+
+* Basic tools are also included in package to allow for sending currency or chips you already have to other players or trading chips or currency for other chips or currencies on the Stellar network.  These tools are not fully covered in this manul.  At this time you will have to look inside each of the ruby *.rb files to get a better idea what is contained in each and how they work.  If you have any questions feel free to ask me sacarlson at IRC #pokerth and I'll add your questions and my answers  to this document for others to read.
+
+* This package also contains files and setup to create a simple AccountServerURL including php programs and mysql database setup file and instructions.  This is optional not needed by most people but here as a reference for people that want to add to it and make improvements. 
 
 # How does pokerth_accounting work? 
 I had originally intended on releasing a modified version of pokerth that would have the needed added features to allow pokerth to work with real or fake worthless crypto money as the first real money peer to peer P2P poker program.  But I later found that to start, this might not be necessary.  I found after some research of the code, that pokerth has the option if enabled to create logs of each event in the game that are saved in sqlite database files.  I found it simple to just create another program process written in Ruby that simply pools the event logs of pokerth every 5 seconds.   What it looks for in this data from pokerth, is if I loose a hand, I find out who the winners are and setup a transaction to pay each of them my part of the pot that I put in the hand, all in real time.    At this point the transaction is sent on the Stellar network to make the neede deposits to the determined parties.  In the future this can easily also be converted to a Stellar or Ripple transactions of real or fake money to each winning opponent that was playing the game using Stellar transactions.   At present pokerth_accounting runs mostly in the background but also can be run in a terminal to view debugging information on the console.  The output at this time is also recorded in data base files that can be viewed with GUI tools to view and analize them.   In pokerth_accountings present state, you must not exit pokerth until after you have had at least one hand with no losses.  With early exit before poketh makes the next sqlite database update, pokerth_accounting will fail to send the last transaction of your funds to the last winners of the last hand.  I hope to find a better way to do this at some point, but this is how it is at present.   A more detailed description of what pokerth_acounting does for the more curious people is this:
@@ -33,42 +68,8 @@ Stellar has almost everything we desire in Internet money transactions.  It's fa
 I developed pokerth_accounting.rb on Linux Mint using ruby.  I have no plans to figure out how this can also be ran on a windows system at this time, but I'm sure it will work as ruby does run on windows and I have attempted to try us ruby functions that should be cross compatable.  I will later right a script that will install all the needed support packages needed to run the present ruby programs on Linux.  The program itself at this time is very small at about 15k bytes that can be viewed and edited to suit if needed.  The program and supporting files will be kept on my github.com account that will be changing over time with new features and fixes added over time.  You will be able to download the needed files and instruction documents from there.  Off the top of my head only sqlite3 package and fullruby packages are needed to be installed to just run pokerth_accounting.rb unedited on most any ubuntu, mint or debian systems.  See install documents for details.
 
 # Future features of pokerth_accounting
-This present release of pokerth_accounting is a bare bones proof of concept.  In the future I would like to have developed at least a GUI control that will allow needed configuration changes and to see the status of Ripple transactions being made.  It might also include getting the status of your Ripple account to see that you are receiving the funds you deserve from the other players in the game.  It will also require a method to manualy add Stellar accounts to player nicknames to allow setup of private game playing.  All though I have now found that the sqlitebrowser has the ability to also edit the pokerth_accounting sqlite database that could also contain the custom configuations so maybe we can put off the GUI for some time.   Stellar also has the feature of built in escrow that I would like to utilize at some point when we have the opportunity.   At present we have to trust that the other players play fair but later with escrow we will prevent any way for other players to cheat or even accidentally fail to send funds.  A  start up deposit to the escrow account will be done before the game to ensure payments will be made after game is completed.  After the game completes or when a player leaves the game the needed funds will be released to the players that won it or back to the original player if he was a winner.   Also when real money and big money is involved there will be more people working on cheating so we will also have to look into setup of crypto card dec.  This will prevent even people on the pokerth server side from having any method of seeing or manipulating card values.  I have done some research on this and it does seem possible with algorithms and code called Mental Poker https://en.wikipedia.org/wiki/Mental_poker that have already been published with open source libs available for some time now.  We will also need a method of transmission of each players Stellar account numbers to link to the players nickname that needs to be sent in real time before the game starts.  This could be done with a small modification to pokerth code or we will have to add some method to link names to accounts with some on-line website method or other.   As in pokerth we will have the same method to setup pot size with an added box for what currency to play with and weather it's fake worthless crypto currency or debt or real money or bitcoins.  A method to chat over IRC to discuss who wants to play for what and when would also be there just as it is now.  I think this might be as simple as setting up another server or server list like the one that is default on pokerth pokerth.net/serverlist.xml.z or pokerth.6dns.org.  When we see what we want to play we will be able to just click on it and start the game much the same as we do now in Internet play.  All the transaction parts should be effortless and invisible from the users perspective.  All these things need to be planed out I hope at least in part by others other than myself.  I'm only here as the seed to provide the ideas and possibilities and to provide my skills in making the impossible possible.   Some of these features may never come to pass as they are only in my imagination.  But I have lots of time so you never know and who's to say I have to do it alone.    
+This present release of pokerth_accounting is a bare bones proof of concept.  In the future I would like to have developed at least a GUI control that will allow needed configuration changes and to see the status of Ripple transactions being made.  It might also include getting the status of your Ripple account to see that you are receiving the funds you deserve from the other players in the game.  It will also require a method to manualy add Stellar accounts to player nicknames to allow setup of private game playing.  All though I have now found that the sqlitebrowser has the ability to also edit the pokerth_accounting sqlite database that could also contain the custom configuations so maybe we can put off the GUI for some time.   Stellar also has the feature of built in escrow that I would like to utilize at some point when we have the opportunity.   At present we have to trust that the other players play fair but later with escrow we will prevent any way for other players to cheat or even accidentally fail to send funds.  A  start up deposit to the escrow account will be done before the game to ensure payments will be made after game is completed.  After the game completes or when a player leaves the game the needed funds will be released to the players that won it or back to the original player if he was a winner.   Also when real money and big money is involved there will be more people working on cheating so we will also have to look into setup of crypto card dec.  This will prevent even people on the pokerth server side from having any method of seeing or manipulating card values.  I have done some research on this and it does seem possible with algorithms and code called Mental Poker https://en.wikipedia.org/wiki/Mental_poker that have already been published with open source libs available for some time now.  We will also need a method of transmission of each players Stellar account numbers to link to the players nickname that needs to be sent in real time before the game starts.  This could be done with a small modification to pokerth code or we will have to add some method to link names to accounts with some on-line website method or other.   As in pokerth we will have the same method to setup pot size with an added box for what currency to play with and weather it's fake worthless crypto currency or debt or real money or bitcoins.  A method to chat over IRC to discuss who wants to play for what and when would also be there just as it is now.  I think this might be as simple as setting up another server or server list like the one that is default on pokerth pokerth.net/serverlist.xml.z or pokerth.6dns.org.  When we see what we want to play we will be able to just click on it and start the game much the same as we do now in Internet play.  All the transaction parts should be effortless and invisible from the users perspective.  All these things need to be planed out I hope at least in part by others other than myself.  I'm only here as the seed to provide the ideas and possibilities and to provide my skills in making the impossible possible.   Some of these features may never come to pass as they are only in my imagination.  But I have lots of time so you never know and who's to say I have to do it alone.  Some of these features are already active and functional on the new version of pokerth_accounting. see features list above for what is presently working in this package.   
 
-# Present working features as of July 11, 2015
-
-*  Local accounting of each player you play with to see how much money or chips over time you have lost to each game player on pokerth.
-
-*  Real time Stellar.org network currency transactions done at the end of each hand (can be disabled to only do local accounting above)
-
-·  Changeable currency to any Stellar.org supported or created currency, default is worthless CHP chips but also Bitcoin BTC or USD, EUR, YEN, GLD.... any crypto currency also can be transacted
-
-·  Settable issurer of currency gateway on Stellar or Ripple networks
-
-·  Auto creation of Stellar.org testnet account number and secrete number at first run that is auto credited with crypto starting cash chips of 100,000 CHP to start for FREE from http://poker.surething.biz. 
-
-· Global score keeping of of how many CHP you made or lost and to whom that the whole world can see, for all registered poker.surething.biz players.  At present it's just a simple table with the Stellar CHP and STR balances of every registered player.  We will make it pretty with searches for players and stuff later. 
-
-·  Settable Stellar or Ripple or other currency networks you create can be selected
-
-·  Chip multiple selectable (Chip_Mult) to allow 10,000 chips to be just 1 cent or .0001 BTC or any multiple.
-
-·  Audio voice status can be enabled to hear status of Stellar transactions going in and out in real time.
-
-·  Audits transactions received on Stellar with what was seen locally in game play
-
-·  by default we use the completely free Stellar.org testnet with worthless but trackable CHP
-
-·  All transactions on Stellar.org are public and trackable so you can research who won how many chips from who at what time.   This is also good to research possible players that you think might be colluding
-
-· In Real money mode you can play for real money in any country in the world in any currency without having your assess taken away. 
-
-
-· Disable Future Stellar payments to selected players in present and future games.
-
-· Basic tools are also included in package to allow for sending currency or chips you already have to other players or trading chips or currency for other chips or currencies on the Stellar network.  These tools are not fully covered in this manul.  At this time you will have to look inside each of the ruby *.rb files to get a better idea what is contained in each and how they work.  If you have any questions feel free to ask me sacarlson at IRC #pokerth and I'll add your questions and my answers  to this document for others to read.
-
-· This package also contains files and setup to create a simple AccountServerURL including php programs and mysql database setup file and instructions.  This is optional not needed by most people but here as a reference for people that want to add to it and make improvements.  
-
+ 
 # Conclusion
-At present this is just a prof of concept that can now be tested with the primitive code that I have now created at this point to see if people will start to accept this new method of real or fake money poker playing and accounting method over the present ranking and score keeping system now used on pokerth.  It all looks fun and exciting to me and I hope it is for some of you as well.
+At present this is just a prof of concept that can now be tested with the primitive code that I have now created at this point to see if people will start to accept this new method of real or fake money P2P poker playing and accounting method over the present ranking and score keeping system now used on pokerth.  It all looks fun and exciting to me and I hope it is for some of you as well.
