@@ -10,19 +10,19 @@ What the pokerth_accounting.rb local database does not contain at this time, but
 # How to install and use
  There is a pdf file in the package that can also be seen here at: [https://github.com/sacarlson/pokerth_accounting/blob/master/instruction_manual.pdf](https://github.com/sacarlson/pokerth_accounting/blob/master/instruction_manual.pdf)  That provides details of how to install, how to use and a breaf outline of the present features included at this time. It also contains embeded screen shots and explains what is seen on the screens in the doc.
 
-# Present working features as of July 11, 2015
+# Present working features
 
 *  Local accounting of each player you play with to see how much money or chips over time you have lost to each game player on pokerth.
 
 *  Real time Stellar.org network currency transactions done at the end of each hand (can be disabled to only do local accounting above)
 
-*  Changeable currency to any Stellar.org supported or created currency, default is worthless CHP chips but also Bitcoin BTC or USD, EUR, YEN, GLD.... any crypto currency also can be transacted
+*  Changeable currency to any Stellar.org supported or created currency, default is worthless CHP chips on Stellar testnet, but also Bitcoin BTC or USD, EUR, YEN, GLD.... any crypto currency also can be transacted on live.stellar.org and on the Ripple network.
 
 *  Settable issurer of currency gateway on Stellar or Ripple networks
 
 *  Auto creation of Stellar.org testnet account number and secrete number at first run that is auto credited with crypto starting cash chips of 100,000 CHP to start for FREE from http://poker.surething.biz. 
 
-* Global score keeping of how many CHP you made or lost and to whom, that the whole world can see, for all registered poker.surething.biz players.  At present it's just a simple table with the Stellar CHP and STR balances of every registered player.  We will make it pretty with searches for players and stuff later. 
+* Global score keeping of how many CHP you made or lost and to whom, that the whole world can see, for all registered poker.surething.biz players.  At present it's just a simple table with the Stellar CHP and STR balances on test.stellar.org network of every registered player.  We will make it pretty with searches for players and stuff later. 
 
 *  Settable Stellar or Ripple or other currency networks you create can be selected
 
