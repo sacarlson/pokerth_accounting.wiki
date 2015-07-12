@@ -1,5 +1,6 @@
 # Pokerth_accounting
 By Sacarlson
+contact us at: freenode #pokerth  
 updated Jul 11 2015
 
 # What is Pokerth_accounting?
@@ -32,12 +33,12 @@ pokerth_accounting.rb is a small add on ruby program that runs on the side of th
 
 *  All transactions on Stellar.org are public and trackable so you can research who won how many chips from who at what time.   This is also good to research possible players that you think might be colluding
 
-* In Real money mode you can play for real money in any country in the world in any currency without having your assess taken away. 
+* In Real money mode you can play for real money in any country in the world in any currency without having your assess taken away.  This is due to the uncentralized payment system of Stellar.
 
 
 * Disable Future Stellar payments to selected players in present and future games.
 
-* Basic tools are also included in package to allow for sending currency or chips you already have to other players or trading chips or currency for other chips or currencies on the Stellar network.  These tools are not fully covered in this manul.  At this time you will have to look inside each of the ruby *.rb files to get a better idea what is contained in each and how they work.  If you have any questions feel free to ask me sacarlson at IRC #pokerth and I'll add your questions and my answers  to this document for others to read.
+* Basic tools are also included in package to allow for sending currency or chips you already have to other players or trading chips or currency for other chips or currencies on the Stellar network.  These tools are not fully covered in this manul.  At this time you will have to look inside each of the ruby *.rb files to get a better idea what is contained in each and how they work.  If you have any questions feel free to ask me sacarlson at freenode IRC #pokerth and I'll add your questions and my answers  to this document for others to read.
 
 * This package also contains files and setup to create a simple AccountServerURL including php programs and mysql database setup file and instructions.  This is optional not needed by most people but here as a reference for people that want to add to it and make improvements. 
 
