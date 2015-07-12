@@ -1,6 +1,6 @@
 # Pokerth_accounting
 By Sacarlson
-contact us at: freenode #pokerth  
+contact us at: freenode IRC #pokerth  
 updated Jul 11 2015
 
 # What is Pokerth_accounting?
