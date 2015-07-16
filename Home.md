@@ -3,6 +3,9 @@ By Sacarlson
 Updated Jul 13 2015
 Contact us at: freenode IRC #pokerth  https://kiwiirc.com/client/irc.freenode.net/#pokerth
 
+Donations accepted in Stellar STR at:  g9s76YSjr3nfiXk9Lzet99N2GEiBdkqtEu
+
+
 
 # What is Pokerth_accounting?
 pokerth_accounting.rb is a small add on ruby program that runs on the side of the popular Pokerth open source Texas holdem poker game.  It's original intent is to test the interface of real money gaming to pokerth using crypto currency such as Bitcoin Stellar or Ripple crypto money but it can also be used as a simple accounting method or score keeping method for pokerth that can supplement the present ranking system that is presently used to judge you opponents skills.   
