@@ -1,6 +1,6 @@
 # Pokerth_accounting
 By Sacarlson
-Updated Aug 3 2015
+Updated Aug 4 2015
 Contact us at: freenode IRC #pokerth  https://kiwiirc.com/client/irc.freenode.net/#pokerth
 Please on IRC don't just ask if you can ask a question JUST ASK IT.  Don't always expect an answer in realtime, we do sleep at times.  I do monitor IRC 24/7 and return most requests within 24 hours.  If you don't remain online on IRC to get your answer, you may see the responce to your question here in the wiki after I've read it.  Much of this wiki is created by people asking me questions.
 
