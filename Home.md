@@ -22,7 +22,7 @@ pokerth_accounting.rb is a small add on ruby program that runs on the side of th
 
 *  Settable issurer of currency gateway on Stellar or Ripple networks
 
-*  Auto creation of a stellar.ddns.net account and a Stellar.org testnet account number and secrete number at first run that is auto credited with crypto starting cash chips of 100,000 CHP to start for FREE from http://stellar.ddns.net.  Note: you will need to run pokerth first and setup your http://www.poker-heros.com account first to setup your poker-heros nickname that we will need here.  
+*  Auto creation of a stellar.ddns.net account and a Stellar.org testnet account number and secrete number at first run that is auto credited with crypto starting cash chips of 100,000 CHP to start for FREE from http://stellar.ddns.net.  Note: you will need to run pokerth first and setup your http://www.poker-heros.com account in Internet Game first to setup your poker-heros nickname if you haven't done so already that we will need here.  
 
 * Global score keeping of how many CHP you made or lost and to whom, that the whole world can see, for all registered [http://stellar.ddns.net](http://stellar.ddns.net) players.  At present it's just a simple table with the Stellar CHP and STR balances on test.stellar.org network of every registered player.  We will make it pretty with searches for players and stuff later. 
 
