@@ -9,11 +9,12 @@ Donations accepted in Stellar STR at:  g9s76YSjr3nfiXk9Lzet99N2GEiBdkqtEu
 
 
 # What is Pokerth_accounting?
-pokerth_accounting.rb is a small add on ruby program that runs on the side of the popular Pokerth open source Texas holdem poker game.  It's original intent is to test the interface of real money gaming to pokerth using crypto currency such as Bitcoin Stellar or Ripple crypto money but it can also be used as a simple accounting method or score keeping method for pokerth that can supplement the present ranking system that is presently used to judge you opponents skills.  
- 
-# Demo screen captured video
-https://drive.google.com/file/d/0B4pSHwxHXW9SQmpmXy03YWxyMWM/view?usp=sharing
-This video shows how to do a fresh install of pokerth_accounting on a Linux Mint 17 system.  It also demonstrates some of the many features and how it is normaly ran and how to setup custom configurations. The video was created running Mint 17 from within virtualbox to show that you can install this on really any system that supports virtualbox including windows and Apple systems.  It's a bit on the long side at about 33 minutes.  It also has a flaw at the begining that seems the video is stuck for the first 3 minutes but then starts working.  The end also shows a flaw in the accounting numbers of the test game that I found was due to running the test game against the computer as an opponent at unrealistic speeds faster than 2 seconds per pool could keep up with. The commit version of pokerth_accounting that was run in the video was d62e1fa791b29fbacf86f204147925c326072e91.   
+pokerth_accounting.rb is a small add on ruby program that runs on the side of the popular Pokerth open source Texas holdem poker game.  It's original intent is to test the interface of real money gaming to pokerth using crypto currency such as Bitcoin Stellar or Ripple crypto money but it can also be used as a simple accounting method or score keeping method for pokerth that can supplement the present ranking system that is presently used to judge you opponents skills. 
+
+# Install screen captured video
+https://drive.google.com/file/d/0B4pSHwxHXW9SV3haQ0pZYTRqOUU/view?usp=sharing
+This is an 8 minute video showing a complete from download to install of pokerth_accounting on a fresh installed Lubuntu system that was running in Virtualbox.  This install was done on commit 79ad337268.  The video also demonstrates the new install feature to manually add your known poker-heroes.com nickname on the command line for the first run of pokerth_accounting.rb yournick.  For a longer more detailed 33 minute video explaining features and operation you can check out https://drive.google.com/file/d/0B4pSHwxHXW9SQmpmXy03YWxyMWM/view?usp=sharing but this is on a slightly older version with a few of the bugs seen in it being corrected in newer released version.
+
 
 # Present working features
 
