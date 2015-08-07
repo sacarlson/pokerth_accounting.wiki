@@ -5,6 +5,6 @@ https://drive.google.com/file/d/0B4pSHwxHXW9SV3haQ0pZYTRqOUU/view?usp=sharing Th
 https://drive.google.com/file/d/0B4pSHwxHXW9SV0t3cWttdHpnMkU/view?usp=sharing.
  Note I zeroed out the accounts before I started this game and ended up loosing. At the end of the game I show the outcome in the accounts database that showed I was down -10,000 and showed the distribution of who won the money from me in the list of players. There is no voice on this video the mike wasn't setup correctly.
 
-# Video with Features show and explained 
+# Video with Features of pokerth_accounting shown and explained 
  A more detailed 33 minute video explaining features and operation you can check out https://drive.google.com/file/d/0B4pSHwxHXW9SQmpmXy03YWxyMWM/view?usp=sharing
 This is on a slightly older version with a few of the bugs seen in it being corrected in newer released version.
