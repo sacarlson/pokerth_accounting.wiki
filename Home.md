@@ -57,6 +57,8 @@ cd ./pokerth_accounting
 sudo apt-get update
 sudo gdebi ./pokerthacc-X.X-X.deb
 ```
+To start program from an xterm $ pokerthacc
+will startup both pokerth and pokerth_accounting.
  There is a pdf file in the package that can also be seen here at: [https://github.com/sacarlson/pokerth_accounting/blob/master/instruction_manual.pdf](https://github.com/sacarlson/pokerth_accounting/blob/master/instruction_manual.pdf)  That provides details of how to install, how to use and a breaf outline of the present features included at this time. It also contains embeded screen shots and explains what is seen on the screens in the doc.  There is also a video showing an example install that can be seen here https://drive.google.com/file/d/0B4pSHwxHXW9SV3haQ0pZYTRqOUU/view?usp=sharing
 This is an 8 minute video showing a complete from download to install of pokerth_accounting on a fresh installed Lubuntu system that was running in Virtualbox.  This install was done on commit 79ad337268.
 
