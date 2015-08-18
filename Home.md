@@ -1,6 +1,6 @@
 # Pokerth_accounting
 By Sacarlson
-Updated Aug 4 2015
+Updated Aug 18 2015
 Contact us at: freenode IRC #pokerth  https://kiwiirc.com/client/irc.freenode.net/#pokerth
 Please on IRC don't ask if you can ask a question JUST ASK IT.  Don't always expect an answer in realtime, we do sleep at times.  I do monitor IRC 24/7 and return most requests within 24 hours.  If you don't remain online on IRC to get your answer, you may see the responce to your question here in the wiki after I've read it.  Much of this wiki is created by people asking me questions.
 
@@ -49,6 +49,14 @@ pokerth_accounting.rb is a small add on ruby program that runs on the side of th
 
 
 # How to install and use
+## Simplified Instructions for Debian type systems:
+note: New debian package now available to make installs on Ubuntu, Mint, debian easy. just double click on pokerthacc-1.0-1.deb that is included in the download zip package or:
+ ```
+git clone https://github.com/sacarlson/pokerth_accounting.git or download zip file
+cd ./pokerth_accounting
+sudo apt-get update
+sudo gdebi ./pokerthacc-X.X-X.deb
+```
  There is a pdf file in the package that can also be seen here at: [https://github.com/sacarlson/pokerth_accounting/blob/master/instruction_manual.pdf](https://github.com/sacarlson/pokerth_accounting/blob/master/instruction_manual.pdf)  That provides details of how to install, how to use and a breaf outline of the present features included at this time. It also contains embeded screen shots and explains what is seen on the screens in the doc.  There is also a video showing an example install that can be seen here https://drive.google.com/file/d/0B4pSHwxHXW9SV3haQ0pZYTRqOUU/view?usp=sharing
 This is an 8 minute video showing a complete from download to install of pokerth_accounting on a fresh installed Lubuntu system that was running in Virtualbox.  This install was done on commit 79ad337268.
 
