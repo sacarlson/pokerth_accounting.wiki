@@ -46,7 +46,7 @@ pokerth_accounting.rb is a small add on ruby program that runs on the side of th
 
 * Basic tools are also included in package to allow for sending currency or chips you already have to other players or trading chips or currency for other chips or currencies on the Stellar network.  These tools are not fully covered in this manul.  At this time you will have to look inside each of the ruby *.rb files to get a better idea what is contained in each and how they work.  If you have any questions feel free to ask me sacarlson at freenode IRC #pokerth and I'll add your questions and my answers  to this document for others to read.
 
-* This package also contains files and setup to create a simple AccountServerURL including php programs and mysql database setup file and instructions.  This is optional not needed by most people but here as a reference for people that want to add to it and make improvements. 
+* This package also contains files and setup to create a simple AccountServerURL including php programs and mysql database setup file and instructions.  This is optional not needed by most people but here as a reference for people that want to add to it and make improvements or if you want to setup your own private game network.  This is the system used presently to convert your poker-heros.com nick name into a Stellar account number so your friends know who they play with and were to send the funds.
 
 
 # How to install and use
