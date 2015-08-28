@@ -1,8 +1,7 @@
 # Pokerth_accounting
-By Sacarlson
-Updated Aug 18 2015
-Contact us at: freenode IRC #stellar-dev  https://kiwiirc.com/client/irc.freenode.net/#stellar-dev
-Please on IRC don't ask if you can ask a question JUST ASK IT.  Don't always expect an answer in realtime, we do sleep at times.  I do monitor IRC 24/7 and return most requests within 24 hours.  If you don't remain online on IRC to get your answer, you may see the responce to your question here in the wiki after I've read it.  Much of this wiki is created by people asking me questions.
+By sacarlson
+Updated Aug 29 2015
+Contact us at: freenode IRC #stellar-dev  https://kiwiirc.com/client/irc.freenode.net/#stellar-dev or https://stellar-public.slack.com.  On IRC or slack.com please don't ask if you can ask a question JUST ASK IT.  Don't always expect an answer in realtime, we do sleep at times (bkk time).  I do monitor IRC 24/7 and return most requests within 24 hours.  If you don't remain online on IRC to get your answer, you may see the responce to your question here in the wiki after I've read it.  Much of this wiki is created by people asking me questions.
 
 Donations accepted in Stellar STR at:  g9s76YSjr3nfiXk9Lzet99N2GEiBdkqtEu
 
